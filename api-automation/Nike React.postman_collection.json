@@ -1,0 +1,64 @@
+{
+	"info": {
+		"_postman_id": "3077e7d9-b3a1-4dd4-909b-998c45f6a688",
+		"name": "Nike React",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "39985767"
+	},
+	"item": [
+		{
+			"name": "Search",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "View Cart",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "Add To Cart",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "PostView cart",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		}
+	],
+	"variable": [
+		{
+			"key": "searched_text",
+			"value": ""
+		},
+		{
+			"key": "selected_product_sku",
+			"value": ""
+		},
+		{
+			"key": "product_qty",
+			"value": ""
+		},
+		{
+			"key": "selected_product_price",
+			"value": ""
+		},
+		{
+			"key": "total_qty",
+			"value": ""
+		}
+	]
+}
